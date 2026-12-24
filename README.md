@@ -80,6 +80,8 @@ npm run dev
   照片静态资源仍位于 `/photos/...`，与 `/photos` 页面共存。
 - 圣诞树项目以相对路径（`base: "./"`）构建，产物整体复制到本仓库的 `public/christmas/`，
   随主站一起由 GitHub Actions 部署到 `/christmas/`（包含手势模型与离线贺卡模板）。
+- 圣诞树背景音乐为 `public/christmas/music.mp3`（《We Wish You a Merry Christmas》纯音乐，公有领域），
+  网页播放与导出视频共用同一文件。
 
 更新圣诞树到站点（需先安装其依赖并确保与本站同级）：
 
