@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh">
+<script type="module" crossorigin src="./assets/index-DFqq0zT8.js"></script>
+
+  <meta charset="UTF-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><link rel="icon" href="data:," /><title>我为你摘了一颗星 · NOËL</title>
+  <style>*{box-sizing:border-box}body{color:#ffe9c3;letter-spacing:2px;background:#040919;margin:0;font:13px system-ui;overflow:hidden}canvas{touch-action:none;display:block}header,footer,aside{z-index:2;position:fixed}header{font:italic 34px Georgia;top:5%;left:5%}small{letter-spacing:5px;margin-top:8px;font:11px system-ui;display:block}aside{gap:8px;display:grid;top:5%;right:4%}button,label{cursor:pointer;color:inherit;letter-spacing:1px;text-align:center;background:#07112488;border:1px solid #eac18944;border-radius:25px;padding:9px 14px;font:12px system-ui}button:hover,label:hover{background:#805e40}footer{text-align:center;width:min(92%,640px);bottom:4%;left:50%;transform:translate(-50%)}input[type=range]{accent-color:#e6bd82;width:100%}nav{justify-content:space-between;display:flex}nav button{background:0 0;border:none;padding:6px}p{text-shadow:0 1px 5px #000}dialog{color:inherit;text-align:center;background:#0d1526;border:1px solid #cca979;border-radius:14px}img{max-width:74vw;max-height:60vh}#tools,body.clean :is(header,footer,aside,#tools){display:none}@media (width<=600px){header{font-size:23px}body:not(.clean) #tools{z-index:3;display:block;position:fixed;top:12px;right:12px}body:not(.tools-open) aside{display:none}aside{top:54px}button,label{padding:6px;font-size:10px}footer{bottom:1%}p{font-size:10px}}#words{white-space:pre-line}#wish{color:#ffe8f4;background:#69274860;border-color:#efb1ca99}[hidden]{display:none!important}</style>
+  <header>Noël <small>星尘圣诞夜</small></header>
+  <button id="tools">照片与设置</button>
+  <aside>
+    <button id="mode">隐藏回忆</button> <button id="sound">♫ 配乐</button
+    ><button id="hands">开启手势</button
+    ><label
+      >加入回忆照片<input
+        hidden
+        type="file"
+        accept="image/*"
+        id="photo"
+        multiple /></label
+    ><button id="wish">送给 TA</button><button id="hide">净屏 H</button>
+  </aside>
+  <footer>
+    <p id="hint">正在点亮星尘…</p>
+    <input type="range" id="seek" min="0" max="26" step=".01" value="0" />
+    <nav>
+      <button data-t="0">星尘</button><button data-t="2.4">聚树</button
+      ><button data-t="9.4">烟花</button><button data-t="15">摘星</button
+      ><button data-t="19.7">寄语</button><button id="pause">Ⅱ 定格</button>
+    </nav>
+  </footer>
+  <dialog id="card">
+    <img id="pic" />
+    <h2 id="words"></h2>
+    <button id="closeCard">收起回忆</button>
+  </dialog>
+  <video hidden playsinline muted id="cam"></video>
+</html>

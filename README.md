@@ -63,6 +63,34 @@ npm run dev
 - `LONG_EDGE = 1200`：长边像素
 - `JPEG_QUALITY = 82`
 
+## 多入口部署：`/photos` 与 `/christmas`
+
+同一个 GitHub Pages 站点现在同时承载两个项目：
+
+| 地址 | 内容 |
+| --- | --- |
+| `/`、`/photos`、`/photos/` | 本站（Chasing Light 摄影作品集），内容完全一致 |
+| `/christmas`、`/christmas/` | 开源项目 `stardust-christmas-main` 的 3D 星尘圣诞树 |
+
+实现方式：
+
+- 摄影站仍以根路径为基准构建，`src/main.tsx` 根据当前地址是否为 `/photos` 或 `/photos/...`
+  动态设置 `BrowserRouter` 的 `basename`；`vite.config.ts` 里的 `photosSubpath` 插件会把
+  `dist/index.html` 复制一份到 `dist/photos/index.html`，让 `/photos/` 能直接命中入口。
+  照片静态资源仍位于 `/photos/...`，与 `/photos` 页面共存。
+- 圣诞树项目以相对路径（`base: "./"`）构建，产物整体复制到本仓库的 `public/christmas/`，
+  随主站一起由 GitHub Actions 部署到 `/christmas/`（包含手势模型与离线贺卡模板）。
+
+更新圣诞树到站点（需先安装其依赖并确保与本站同级）：
+
+```bash
+npm run christmas:sync
+```
+
+脚本会先在同级的 `../stardust-christmas-main` 执行 `npm run build`，再把 `dist/` 同步到
+`public/christmas/`。若已手动构建好，可用 `node scripts/sync-christmas.js --no-build` 跳过构建。
+同步完成后按常规提交并推送 `main` 即可发布。
+
 ## 构建与部署
 
 ```bash

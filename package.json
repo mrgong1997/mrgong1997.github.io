@@ -11,6 +11,7 @@
     "photos:compress": "node scripts/compress-photos.js",
     "photos:sync": "node scripts/sync-photos.js",
     "photos": "npm run photos:compress && npm run photos:sync",
+    "christmas:sync": "node scripts/sync-christmas.js",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist -b gh-pages -m \"chore(deploy): publish site\""
   },
