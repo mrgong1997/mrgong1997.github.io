@@ -82,6 +82,10 @@ npm run dev
   随主站一起由 GitHub Actions 部署到 `/christmas/`（包含手势模型与离线贺卡模板）。
 - 圣诞树背景音乐为 `public/christmas/music.mp3`（《We Wish You a Merry Christmas》纯音乐，公有领域），
   网页播放与导出视频共用同一文件。
+- 照片贺卡短链接：点击「加密分享」后，照片与祝福在浏览器端用 AES-GCM 加密，
+  密文保存到 pastes.dev，密钥只放在链接的 `#` 片段里，最终链接形如
+  `https://mrgong1997.github.io/christmas/#c=<id>.<key>`（约 100 字符，一行即可）。
+  纯文字贺卡仍直接使用较短的 `#gift=` 链接。
 
 更新圣诞树到站点（需先安装其依赖并确保与本站同级）：
 
