@@ -23,63 +23,6 @@ export const photos: PhotoConfig[] = [
     }
   },
   {
-    "id": "小鸟-3E7A7830",
-    "src": "/photos/小鸟/3E7A7830.JPG",
-    "alt": "3E7A7830",
-    "tags": [
-      "小鸟"
-    ],
-    "thumbnail": "/photos/thumbnails/小鸟/3E7A7830.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "RF100-400mm F5.6-8 IS USM",
-      "focalLength": "400mm",
-      "aperture": "f/8",
-      "shutterSpeed": "1/125",
-      "iso": 1600,
-      "date": "2026-10-07"
-    }
-  },
-  {
-    "id": "大熊猫-3E7A7312",
-    "src": "/photos/大熊猫/3E7A7312.JPG",
-    "alt": "3E7A7312",
-    "tags": [
-      "大熊猫"
-    ],
-    "thumbnail": "/photos/thumbnails/大熊猫/3E7A7312.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "RF100-400mm F5.6-8 IS USM",
-      "focalLength": "183mm",
-      "aperture": "f/7.1",
-      "shutterSpeed": "1/125",
-      "iso": 2500,
-      "date": "2026-10-02"
-    }
-  },
-  {
-    "id": "大熊猫-3E7A7322",
-    "src": "/photos/大熊猫/3E7A7322.JPG",
-    "alt": "3E7A7322",
-    "tags": [
-      "大熊猫"
-    ],
-    "thumbnail": "/photos/thumbnails/大熊猫/3E7A7322.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "RF100-400mm F5.6-8 IS USM",
-      "focalLength": "183mm",
-      "aperture": "f/7.1",
-      "shutterSpeed": "1/125",
-      "iso": 2500,
-      "date": "2026-10-02"
-    }
-  },
-  {
     "id": "大熊猫-3E7A7335",
     "src": "/photos/大熊猫/3E7A7335.JPG",
     "alt": "3E7A7335",
@@ -131,44 +74,6 @@ export const photos: PhotoConfig[] = [
       "lens": "RF100-400mm F5.6-8 IS USM",
       "focalLength": "300mm",
       "aperture": "f/8",
-      "shutterSpeed": "1/125",
-      "iso": 1600,
-      "date": "2026-10-02"
-    }
-  },
-  {
-    "id": "大熊猫-3E7A7422",
-    "src": "/photos/大熊猫/3E7A7422.JPG",
-    "alt": "3E7A7422",
-    "tags": [
-      "大熊猫"
-    ],
-    "thumbnail": "/photos/thumbnails/大熊猫/3E7A7422.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "RF100-400mm F5.6-8 IS USM",
-      "focalLength": "225mm",
-      "aperture": "f/7.1",
-      "shutterSpeed": "1/125",
-      "iso": 1600,
-      "date": "2026-10-02"
-    }
-  },
-  {
-    "id": "大熊猫-3E7A7424",
-    "src": "/photos/大熊猫/3E7A7424.JPG",
-    "alt": "3E7A7424",
-    "tags": [
-      "大熊猫"
-    ],
-    "thumbnail": "/photos/thumbnails/大熊猫/3E7A7424.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "RF100-400mm F5.6-8 IS USM",
-      "focalLength": "236mm",
-      "aperture": "f/7.1",
       "shutterSpeed": "1/125",
       "iso": 1600,
       "date": "2026-10-02"
@@ -308,25 +213,6 @@ export const photos: PhotoConfig[] = [
     }
   },
   {
-    "id": "小鸟-3E7A6006",
-    "src": "/photos/小鸟/3E7A6006.JPG",
-    "alt": "3E7A6006",
-    "tags": [
-      "小鸟"
-    ],
-    "thumbnail": "/photos/thumbnails/小鸟/3E7A6006.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "RF100-400mm F5.6-8 IS USM",
-      "focalLength": "400mm",
-      "aperture": "f/8",
-      "shutterSpeed": "1/200",
-      "iso": 1600,
-      "date": "2026-09-11"
-    }
-  },
-  {
     "id": "小鸟-3E7A6029",
     "src": "/photos/小鸟/3E7A6029.JPG",
     "alt": "3E7A6029",
@@ -400,6 +286,139 @@ export const photos: PhotoConfig[] = [
       "shutterSpeed": "1/125",
       "iso": 6400,
       "date": "2026-09-05"
+    }
+  },
+  {
+    "id": "青山江滩-3E7A5473",
+    "src": "/photos/青山江滩/3E7A5473.JPG",
+    "alt": "3E7A5473",
+    "tags": [
+      "青山江滩"
+    ],
+    "thumbnail": "/photos/thumbnails/青山江滩/3E7A5473.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "17-40mm F1.8 DC | Art 025",
+      "focalLength": "40mm",
+      "aperture": "f/2",
+      "shutterSpeed": "1/1000",
+      "iso": 100,
+      "date": "2026-08-27"
+    }
+  },
+  {
+    "id": "青山江滩-3E7A5485",
+    "src": "/photos/青山江滩/3E7A5485.JPG",
+    "alt": "3E7A5485",
+    "tags": [
+      "青山江滩"
+    ],
+    "thumbnail": "/photos/thumbnails/青山江滩/3E7A5485.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "17-40mm F1.8 DC | Art 025",
+      "focalLength": "21mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/60",
+      "iso": 200,
+      "date": "2026-08-27"
+    }
+  },
+  {
+    "id": "青山江滩-3E7A5521",
+    "src": "/photos/青山江滩/3E7A5521.JPG",
+    "alt": "3E7A5521",
+    "tags": [
+      "青山江滩"
+    ],
+    "thumbnail": "/photos/thumbnails/青山江滩/3E7A5521.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "17-40mm F1.8 DC | Art 025",
+      "focalLength": "40mm",
+      "aperture": "f/2.8",
+      "shutterSpeed": "1/1000",
+      "iso": 100,
+      "date": "2026-08-27"
+    }
+  },
+  {
+    "id": "青山江滩-3E7A5530",
+    "src": "/photos/青山江滩/3E7A5530.JPG",
+    "alt": "3E7A5530",
+    "tags": [
+      "青山江滩"
+    ],
+    "thumbnail": "/photos/thumbnails/青山江滩/3E7A5530.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "17-40mm F1.8 DC | Art 025",
+      "focalLength": "35mm",
+      "aperture": "f/2.8",
+      "shutterSpeed": "1/250",
+      "iso": 100,
+      "date": "2026-08-27"
+    }
+  },
+  {
+    "id": "青山江滩-3E7A5549",
+    "src": "/photos/青山江滩/3E7A5549.JPG",
+    "alt": "3E7A5549",
+    "tags": [
+      "青山江滩"
+    ],
+    "thumbnail": "/photos/thumbnails/青山江滩/3E7A5549.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "17-40mm F1.8 DC | Art 025",
+      "focalLength": "23mm",
+      "aperture": "f/2.8",
+      "shutterSpeed": "1/125",
+      "iso": 100,
+      "date": "2026-08-27"
+    }
+  },
+  {
+    "id": "青山江滩-3E7A5588",
+    "src": "/photos/青山江滩/3E7A5588.JPG",
+    "alt": "3E7A5588",
+    "tags": [
+      "青山江滩"
+    ],
+    "thumbnail": "/photos/thumbnails/青山江滩/3E7A5588.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "270mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/1000",
+      "iso": 800,
+      "date": "2026-08-27"
+    }
+  },
+  {
+    "id": "青山江滩-3E7A5589",
+    "src": "/photos/青山江滩/3E7A5589.JPG",
+    "alt": "3E7A5589",
+    "tags": [
+      "青山江滩"
+    ],
+    "thumbnail": "/photos/thumbnails/青山江滩/3E7A5589.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "100mm",
+      "aperture": "f/5.6",
+      "shutterSpeed": "1/1000",
+      "iso": 800,
+      "date": "2026-08-27"
     }
   },
   {
