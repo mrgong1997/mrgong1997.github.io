@@ -4,22 +4,991 @@ import type { PhotoConfig } from '@/types/photo';
 
 export const photos: PhotoConfig[] = [
   {
-    "id": "江滩-凌波门-3E7A1231",
-    "src": "/photos/江滩&凌波门/3E7A1231.JPG",
-    "alt": "3E7A1231",
+    "id": "小鸟-3E7A7827",
+    "src": "/photos/小鸟/3E7A7827.JPG",
+    "alt": "3E7A7827",
     "tags": [
-      "江滩&凌波门"
+      "小鸟"
     ],
-    "thumbnail": "/photos/thumbnails/江滩&凌波门/3E7A1231.JPG",
+    "thumbnail": "/photos/thumbnails/小鸟/3E7A7827.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/125",
+      "iso": 1600,
+      "date": "2026-10-07"
+    }
+  },
+  {
+    "id": "小鸟-3E7A7830",
+    "src": "/photos/小鸟/3E7A7830.JPG",
+    "alt": "3E7A7830",
+    "tags": [
+      "小鸟"
+    ],
+    "thumbnail": "/photos/thumbnails/小鸟/3E7A7830.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/125",
+      "iso": 1600,
+      "date": "2026-10-07"
+    }
+  },
+  {
+    "id": "大熊猫-3E7A7312",
+    "src": "/photos/大熊猫/3E7A7312.JPG",
+    "alt": "3E7A7312",
+    "tags": [
+      "大熊猫"
+    ],
+    "thumbnail": "/photos/thumbnails/大熊猫/3E7A7312.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "183mm",
+      "aperture": "f/7.1",
+      "shutterSpeed": "1/125",
+      "iso": 2500,
+      "date": "2026-10-02"
+    }
+  },
+  {
+    "id": "大熊猫-3E7A7322",
+    "src": "/photos/大熊猫/3E7A7322.JPG",
+    "alt": "3E7A7322",
+    "tags": [
+      "大熊猫"
+    ],
+    "thumbnail": "/photos/thumbnails/大熊猫/3E7A7322.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "183mm",
+      "aperture": "f/7.1",
+      "shutterSpeed": "1/125",
+      "iso": 2500,
+      "date": "2026-10-02"
+    }
+  },
+  {
+    "id": "大熊猫-3E7A7335",
+    "src": "/photos/大熊猫/3E7A7335.JPG",
+    "alt": "3E7A7335",
+    "tags": [
+      "大熊猫"
+    ],
+    "thumbnail": "/photos/thumbnails/大熊猫/3E7A7335.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "156mm",
+      "aperture": "f/7.1",
+      "shutterSpeed": "1/125",
+      "iso": 2500,
+      "date": "2026-10-02"
+    }
+  },
+  {
+    "id": "大熊猫-3E7A7347",
+    "src": "/photos/大熊猫/3E7A7347.JPG",
+    "alt": "3E7A7347",
+    "tags": [
+      "大熊猫"
+    ],
+    "thumbnail": "/photos/thumbnails/大熊猫/3E7A7347.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "236mm",
+      "aperture": "f/7.1",
+      "shutterSpeed": "1/125",
+      "iso": 2000,
+      "date": "2026-10-02"
+    }
+  },
+  {
+    "id": "大熊猫-3E7A7355",
+    "src": "/photos/大熊猫/3E7A7355.JPG",
+    "alt": "3E7A7355",
+    "tags": [
+      "大熊猫"
+    ],
+    "thumbnail": "/photos/thumbnails/大熊猫/3E7A7355.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "300mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/125",
+      "iso": 1600,
+      "date": "2026-10-02"
+    }
+  },
+  {
+    "id": "大熊猫-3E7A7422",
+    "src": "/photos/大熊猫/3E7A7422.JPG",
+    "alt": "3E7A7422",
+    "tags": [
+      "大熊猫"
+    ],
+    "thumbnail": "/photos/thumbnails/大熊猫/3E7A7422.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "225mm",
+      "aperture": "f/7.1",
+      "shutterSpeed": "1/125",
+      "iso": 1600,
+      "date": "2026-10-02"
+    }
+  },
+  {
+    "id": "大熊猫-3E7A7424",
+    "src": "/photos/大熊猫/3E7A7424.JPG",
+    "alt": "3E7A7424",
+    "tags": [
+      "大熊猫"
+    ],
+    "thumbnail": "/photos/thumbnails/大熊猫/3E7A7424.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "236mm",
+      "aperture": "f/7.1",
+      "shutterSpeed": "1/125",
+      "iso": 1600,
+      "date": "2026-10-02"
+    }
+  },
+  {
+    "id": "大熊猫-3E7A7432",
+    "src": "/photos/大熊猫/3E7A7432.JPG",
+    "alt": "3E7A7432",
+    "tags": [
+      "大熊猫"
+    ],
+    "thumbnail": "/photos/thumbnails/大熊猫/3E7A7432.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "236mm",
+      "aperture": "f/7.1",
+      "shutterSpeed": "1/125",
+      "iso": 1600,
+      "date": "2026-10-02"
+    }
+  },
+  {
+    "id": "小鸟-3E7A6823",
+    "src": "/photos/小鸟/3E7A6823.JPG",
+    "alt": "3E7A6823",
+    "tags": [
+      "小鸟"
+    ],
+    "thumbnail": "/photos/thumbnails/小鸟/3E7A6823.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/250",
+      "iso": 200,
+      "date": "2026-09-16"
+    }
+  },
+  {
+    "id": "小鸟-3E7A6095",
+    "src": "/photos/小鸟/3E7A6095.JPG",
+    "alt": "3E7A6095",
+    "tags": [
+      "小鸟"
+    ],
+    "thumbnail": "/photos/thumbnails/小鸟/3E7A6095.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/125",
+      "iso": 400,
+      "date": "2026-09-12"
+    }
+  },
+  {
+    "id": "小鸟-3E7A6110",
+    "src": "/photos/小鸟/3E7A6110.JPG",
+    "alt": "3E7A6110",
+    "tags": [
+      "小鸟"
+    ],
+    "thumbnail": "/photos/thumbnails/小鸟/3E7A6110.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/125",
+      "iso": 400,
+      "date": "2026-09-12"
+    }
+  },
+  {
+    "id": "小鸟-3E7A6630",
+    "src": "/photos/小鸟/3E7A6630.JPG",
+    "alt": "3E7A6630",
+    "tags": [
+      "小鸟"
+    ],
+    "thumbnail": "/photos/thumbnails/小鸟/3E7A6630.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/1000",
+      "iso": 2000,
+      "date": "2026-09-12"
+    }
+  },
+  {
+    "id": "小鸟-3E7A6692",
+    "src": "/photos/小鸟/3E7A6692.JPG",
+    "alt": "3E7A6692",
+    "tags": [
+      "小鸟"
+    ],
+    "thumbnail": "/photos/thumbnails/小鸟/3E7A6692.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/1000",
+      "iso": 2000,
+      "date": "2026-09-12"
+    }
+  },
+  {
+    "id": "小鸟-3E7A6729",
+    "src": "/photos/小鸟/3E7A6729.JPG",
+    "alt": "3E7A6729",
+    "tags": [
+      "小鸟"
+    ],
+    "thumbnail": "/photos/thumbnails/小鸟/3E7A6729.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/250",
+      "iso": 800,
+      "date": "2026-09-12"
+    }
+  },
+  {
+    "id": "小鸟-3E7A6006",
+    "src": "/photos/小鸟/3E7A6006.JPG",
+    "alt": "3E7A6006",
+    "tags": [
+      "小鸟"
+    ],
+    "thumbnail": "/photos/thumbnails/小鸟/3E7A6006.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/200",
+      "iso": 1600,
+      "date": "2026-09-11"
+    }
+  },
+  {
+    "id": "小鸟-3E7A6029",
+    "src": "/photos/小鸟/3E7A6029.JPG",
+    "alt": "3E7A6029",
+    "tags": [
+      "小鸟"
+    ],
+    "thumbnail": "/photos/thumbnails/小鸟/3E7A6029.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/200",
+      "iso": 1600,
+      "date": "2026-09-11"
+    }
+  },
+  {
+    "id": "小鸟-3E7A6036",
+    "src": "/photos/小鸟/3E7A6036.JPG",
+    "alt": "3E7A6036",
+    "tags": [
+      "小鸟"
+    ],
+    "thumbnail": "/photos/thumbnails/小鸟/3E7A6036.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/60",
+      "iso": 400,
+      "date": "2026-09-11"
+    }
+  },
+  {
+    "id": "小鸟-3E7A5613",
+    "src": "/photos/小鸟/3E7A5613.JPG",
+    "alt": "3E7A5613",
+    "tags": [
+      "小鸟"
+    ],
+    "thumbnail": "/photos/thumbnails/小鸟/3E7A5613.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "300mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/250",
+      "iso": 6400,
+      "date": "2026-09-07"
+    }
+  },
+  {
+    "id": "小鸟-3E7A5601",
+    "src": "/photos/小鸟/3E7A5601.JPG",
+    "alt": "3E7A5601",
+    "tags": [
+      "小鸟"
+    ],
+    "thumbnail": "/photos/thumbnails/小鸟/3E7A5601.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/125",
+      "iso": 6400,
+      "date": "2026-09-05"
+    }
+  },
+  {
+    "id": "黄鹤楼-3E7A5448",
+    "src": "/photos/黄鹤楼/3E7A5448.JPG",
+    "alt": "3E7A5448",
+    "tags": [
+      "黄鹤楼"
+    ],
+    "thumbnail": "/photos/thumbnails/黄鹤楼/3E7A5448.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "104mm",
+      "aperture": "f/5.6",
+      "shutterSpeed": "1/1600",
+      "iso": 400,
+      "date": "2026-08-27"
+    }
+  },
+  {
+    "id": "黄鹤楼-3E7A5457",
+    "src": "/photos/黄鹤楼/3E7A5457.JPG",
+    "alt": "3E7A5457",
+    "tags": [
+      "黄鹤楼"
+    ],
+    "thumbnail": "/photos/thumbnails/黄鹤楼/3E7A5457.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "17-40mm F1.8 DC | Art 025",
+      "focalLength": "24mm",
+      "aperture": "f/11",
+      "shutterSpeed": "1/30",
+      "iso": 100,
+      "date": "2026-08-27"
+    }
+  },
+  {
+    "id": "武昌湾-3E7A5260",
+    "src": "/photos/武昌湾/3E7A5260.JPG",
+    "alt": "3E7A5260",
+    "tags": [
+      "武昌湾"
+    ],
+    "thumbnail": "/photos/thumbnails/武昌湾/3E7A5260.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "17-40mm F1.8 DC | Art 025",
+      "focalLength": "17mm",
+      "aperture": "f/11",
+      "shutterSpeed": "1/125",
+      "iso": 800,
+      "date": "2026-08-24"
+    }
+  },
+  {
+    "id": "武昌湾-3E7A5267",
+    "src": "/photos/武昌湾/3E7A5267.JPG",
+    "alt": "3E7A5267",
+    "tags": [
+      "武昌湾"
+    ],
+    "thumbnail": "/photos/thumbnails/武昌湾/3E7A5267.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "17-40mm F1.8 DC | Art 025",
+      "focalLength": "28mm",
+      "aperture": "f/2.8",
+      "shutterSpeed": "1/500",
+      "iso": 100,
+      "date": "2026-08-24"
+    }
+  },
+  {
+    "id": "武昌湾-3E7A5290",
+    "src": "/photos/武昌湾/3E7A5290.JPG",
+    "alt": "3E7A5290",
+    "tags": [
+      "武昌湾"
+    ],
+    "thumbnail": "/photos/thumbnails/武昌湾/3E7A5290.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "17-40mm F1.8 DC | Art 025",
+      "focalLength": "17mm",
+      "aperture": "f/5.6",
+      "shutterSpeed": "1/60",
+      "iso": 400,
+      "date": "2026-08-24"
+    }
+  },
+  {
+    "id": "武昌湾-3E7A5298",
+    "src": "/photos/武昌湾/3E7A5298.JPG",
+    "alt": "3E7A5298",
+    "tags": [
+      "武昌湾"
+    ],
+    "thumbnail": "/photos/thumbnails/武昌湾/3E7A5298.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "17-40mm F1.8 DC | Art 025",
+      "focalLength": "17mm",
+      "aperture": "f/2.8",
+      "shutterSpeed": "1/60",
+      "iso": 200,
+      "date": "2026-08-24"
+    }
+  },
+  {
+    "id": "武昌湾-3E7A5301",
+    "src": "/photos/武昌湾/3E7A5301.JPG",
+    "alt": "3E7A5301",
+    "tags": [
+      "武昌湾"
+    ],
+    "thumbnail": "/photos/thumbnails/武昌湾/3E7A5301.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "17-40mm F1.8 DC | Art 025",
+      "focalLength": "21mm",
+      "aperture": "f/5.6",
+      "shutterSpeed": "1/250",
+      "iso": 400,
+      "date": "2026-08-24"
+    }
+  },
+  {
+    "id": "武昌湾-3E7A5315",
+    "src": "/photos/武昌湾/3E7A5315.JPG",
+    "alt": "3E7A5315",
+    "tags": [
+      "武昌湾"
+    ],
+    "thumbnail": "/photos/thumbnails/武昌湾/3E7A5315.JPG",
     "exif": {
       "make": "Canon",
       "model": "Canon EOS R7",
       "lens": "17-40mm F1.8 DC | Art 025",
       "focalLength": "40mm",
       "aperture": "f/2",
-      "shutterSpeed": "1/100",
+      "shutterSpeed": "1/60",
       "iso": 1600,
-      "date": "2026-04-26"
+      "date": "2026-08-24"
+    }
+  },
+  {
+    "id": "武昌湾-3E7A5361",
+    "src": "/photos/武昌湾/3E7A5361.JPG",
+    "alt": "3E7A5361",
+    "tags": [
+      "武昌湾"
+    ],
+    "thumbnail": "/photos/thumbnails/武昌湾/3E7A5361.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "156mm",
+      "aperture": "f/6.3",
+      "shutterSpeed": "1/4",
+      "iso": 800,
+      "date": "2026-08-24"
+    }
+  },
+  {
+    "id": "黄鹤楼-3E7A5421",
+    "src": "/photos/黄鹤楼/3E7A5421.JPG",
+    "alt": "3E7A5421",
+    "tags": [
+      "黄鹤楼"
+    ],
+    "thumbnail": "/photos/thumbnails/黄鹤楼/3E7A5421.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "17-40mm F1.8 DC | Art 025",
+      "focalLength": "30mm",
+      "aperture": "f/2",
+      "shutterSpeed": "1/125",
+      "iso": 100,
+      "date": "2026-08-24"
+    }
+  },
+  {
+    "id": "黄鹤楼-3E7A5008",
+    "src": "/photos/黄鹤楼/3E7A5008.JPG",
+    "alt": "3E7A5008",
+    "tags": [
+      "黄鹤楼"
+    ],
+    "thumbnail": "/photos/thumbnails/黄鹤楼/3E7A5008.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "100mm",
+      "aperture": "f/5.6",
+      "shutterSpeed": "1/250",
+      "iso": 200,
+      "date": "2026-08-22"
+    }
+  },
+  {
+    "id": "黄鹤楼-3E7A5012",
+    "src": "/photos/黄鹤楼/3E7A5012.JPG",
+    "alt": "3E7A5012",
+    "tags": [
+      "黄鹤楼"
+    ],
+    "thumbnail": "/photos/thumbnails/黄鹤楼/3E7A5012.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "300mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/250",
+      "iso": 400,
+      "date": "2026-08-22"
+    }
+  },
+  {
+    "id": "黄鹤楼-3E7A5044",
+    "src": "/photos/黄鹤楼/3E7A5044.JPG",
+    "alt": "3E7A5044",
+    "tags": [
+      "黄鹤楼"
+    ],
+    "thumbnail": "/photos/thumbnails/黄鹤楼/3E7A5044.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "100mm",
+      "aperture": "f/5.6",
+      "shutterSpeed": "1/500",
+      "iso": 400,
+      "date": "2026-08-22"
+    }
+  },
+  {
+    "id": "荷花-3E7A4477",
+    "src": "/photos/荷花/3E7A4477.JPG",
+    "alt": "3E7A4477",
+    "tags": [
+      "荷花"
+    ],
+    "thumbnail": "/photos/thumbnails/荷花/3E7A4477.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "100mm",
+      "aperture": "f/7.1",
+      "shutterSpeed": "1/125",
+      "iso": 100,
+      "date": "2026-08-08"
+    }
+  },
+  {
+    "id": "荷花-3E7A4533",
+    "src": "/photos/荷花/3E7A4533.JPG",
+    "alt": "3E7A4533",
+    "tags": [
+      "荷花"
+    ],
+    "thumbnail": "/photos/thumbnails/荷花/3E7A4533.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "248mm",
+      "aperture": "f/7.1",
+      "shutterSpeed": "1/320",
+      "iso": 250,
+      "date": "2026-08-08"
+    }
+  },
+  {
+    "id": "荷花-3E7A4542",
+    "src": "/photos/荷花/3E7A4542.JPG",
+    "alt": "3E7A4542",
+    "tags": [
+      "荷花"
+    ],
+    "thumbnail": "/photos/thumbnails/荷花/3E7A4542.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "100mm",
+      "aperture": "f/7.1",
+      "shutterSpeed": "1/320",
+      "iso": 100,
+      "date": "2026-08-08"
+    }
+  },
+  {
+    "id": "荷花-3E7A4614",
+    "src": "/photos/荷花/3E7A4614.JPG",
+    "alt": "3E7A4614",
+    "tags": [
+      "荷花"
+    ],
+    "thumbnail": "/photos/thumbnails/荷花/3E7A4614.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "325mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/500",
+      "iso": 1600,
+      "date": "2026-08-08"
+    }
+  },
+  {
+    "id": "荷花-3E7A4650",
+    "src": "/photos/荷花/3E7A4650.JPG",
+    "alt": "3E7A4650",
+    "tags": [
+      "荷花"
+    ],
+    "thumbnail": "/photos/thumbnails/荷花/3E7A4650.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/500",
+      "iso": 100,
+      "date": "2026-08-08"
+    }
+  },
+  {
+    "id": "荷花-3E7A4662",
+    "src": "/photos/荷花/3E7A4662.JPG",
+    "alt": "3E7A4662",
+    "tags": [
+      "荷花"
+    ],
+    "thumbnail": "/photos/thumbnails/荷花/3E7A4662.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "300mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/125",
+      "iso": 200,
+      "date": "2026-08-08"
+    }
+  },
+  {
+    "id": "荷花-3E7A4687",
+    "src": "/photos/荷花/3E7A4687.JPG",
+    "alt": "3E7A4687",
+    "tags": [
+      "荷花"
+    ],
+    "thumbnail": "/photos/thumbnails/荷花/3E7A4687.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "300mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/60",
+      "iso": 200,
+      "date": "2026-08-08"
+    }
+  },
+  {
+    "id": "小鸟-3E7A4177",
+    "src": "/photos/小鸟/3E7A4177.JPG",
+    "alt": "3E7A4177",
+    "tags": [
+      "小鸟"
+    ],
+    "thumbnail": "/photos/thumbnails/小鸟/3E7A4177.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/2000",
+      "iso": 1600,
+      "date": "2026-06-09"
+    }
+  },
+  {
+    "id": "小鸟-3E7A3171",
+    "src": "/photos/小鸟/3E7A3171.JPG",
+    "alt": "3E7A3171",
+    "tags": [
+      "小鸟"
+    ],
+    "thumbnail": "/photos/thumbnails/小鸟/3E7A3171.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/80",
+      "iso": 100,
+      "date": "2026-06-06"
+    }
+  },
+  {
+    "id": "小鸟-3E7A3179",
+    "src": "/photos/小鸟/3E7A3179.JPG",
+    "alt": "3E7A3179",
+    "tags": [
+      "小鸟"
+    ],
+    "thumbnail": "/photos/thumbnails/小鸟/3E7A3179.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/9",
+      "shutterSpeed": "1/250",
+      "iso": 1000,
+      "date": "2026-06-06"
+    }
+  },
+  {
+    "id": "小鸟-3E7A2856",
+    "src": "/photos/小鸟/3E7A2856.JPG",
+    "alt": "3E7A2856",
+    "tags": [
+      "小鸟"
+    ],
+    "thumbnail": "/photos/thumbnails/小鸟/3E7A2856.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "270mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/125",
+      "iso": 1600,
+      "date": "2026-05-31"
+    }
+  },
+  {
+    "id": "小鸟-3E7A2918",
+    "src": "/photos/小鸟/3E7A2918.JPG",
+    "alt": "3E7A2918",
+    "tags": [
+      "小鸟"
+    ],
+    "thumbnail": "/photos/thumbnails/小鸟/3E7A2918.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/250",
+      "iso": 200,
+      "date": "2026-05-31"
+    }
+  },
+  {
+    "id": "小鸟-3E7A2937",
+    "src": "/photos/小鸟/3E7A2937.JPG",
+    "alt": "3E7A2937",
+    "tags": [
+      "小鸟"
+    ],
+    "thumbnail": "/photos/thumbnails/小鸟/3E7A2937.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "300mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/125",
+      "iso": 800,
+      "date": "2026-05-31"
+    }
+  },
+  {
+    "id": "小鸟-3E7A3022",
+    "src": "/photos/小鸟/3E7A3022.JPG",
+    "alt": "3E7A3022",
+    "tags": [
+      "小鸟"
+    ],
+    "thumbnail": "/photos/thumbnails/小鸟/3E7A3022.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "300mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/125",
+      "iso": 800,
+      "date": "2026-05-31"
+    }
+  },
+  {
+    "id": "小鸟-3E7A3086",
+    "src": "/photos/小鸟/3E7A3086.JPG",
+    "alt": "3E7A3086",
+    "tags": [
+      "小鸟"
+    ],
+    "thumbnail": "/photos/thumbnails/小鸟/3E7A3086.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/125",
+      "iso": 800,
+      "date": "2026-05-31"
+    }
+  },
+  {
+    "id": "小鸟-3E7A2438",
+    "src": "/photos/小鸟/3E7A2438.JPG",
+    "alt": "3E7A2438",
+    "tags": [
+      "小鸟"
+    ],
+    "thumbnail": "/photos/thumbnails/小鸟/3E7A2438.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/250",
+      "iso": 800,
+      "date": "2026-05-10"
+    }
+  },
+  {
+    "id": "小鸟-3E7A2495",
+    "src": "/photos/小鸟/3E7A2495.JPG",
+    "alt": "3E7A2495",
+    "tags": [
+      "小鸟"
+    ],
+    "thumbnail": "/photos/thumbnails/小鸟/3E7A2495.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "248mm",
+      "aperture": "f/7.1",
+      "shutterSpeed": "1/250",
+      "iso": 1600,
+      "date": "2026-05-10"
+    }
+  },
+  {
+    "id": "小鸟-3E7A2511",
+    "src": "/photos/小鸟/3E7A2511.JPG",
+    "alt": "3E7A2511",
+    "tags": [
+      "小鸟"
+    ],
+    "thumbnail": "/photos/thumbnails/小鸟/3E7A2511.JPG",
+    "exif": {
+      "make": "Canon",
+      "model": "Canon EOS R7",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutterSpeed": "1/250",
+      "iso": 1600,
+      "date": "2026-05-10"
     }
   },
   {
@@ -38,63 +1007,6 @@ export const photos: PhotoConfig[] = [
       "aperture": "f/2",
       "shutterSpeed": "1/640",
       "iso": 400,
-      "date": "2026-04-26"
-    }
-  },
-  {
-    "id": "江滩-凌波门-3E7A1256",
-    "src": "/photos/江滩&凌波门/3E7A1256.JPG",
-    "alt": "3E7A1256",
-    "tags": [
-      "江滩&凌波门"
-    ],
-    "thumbnail": "/photos/thumbnails/江滩&凌波门/3E7A1256.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/3200",
-      "iso": 400,
-      "date": "2026-04-26"
-    }
-  },
-  {
-    "id": "江滩-凌波门-3E7A1275",
-    "src": "/photos/江滩&凌波门/3E7A1275.JPG",
-    "alt": "3E7A1275",
-    "tags": [
-      "江滩&凌波门"
-    ],
-    "thumbnail": "/photos/thumbnails/江滩&凌波门/3E7A1275.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/2500",
-      "iso": 100,
-      "date": "2026-04-26"
-    }
-  },
-  {
-    "id": "江滩-凌波门-3E7A1276",
-    "src": "/photos/江滩&凌波门/3E7A1276.JPG",
-    "alt": "3E7A1276",
-    "tags": [
-      "江滩&凌波门"
-    ],
-    "thumbnail": "/photos/thumbnails/江滩&凌波门/3E7A1276.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/2500",
-      "iso": 100,
       "date": "2026-04-26"
     }
   },
@@ -118,25 +1030,6 @@ export const photos: PhotoConfig[] = [
     }
   },
   {
-    "id": "江滩-凌波门-3E7A1280",
-    "src": "/photos/江滩&凌波门/3E7A1280.JPG",
-    "alt": "3E7A1280",
-    "tags": [
-      "江滩&凌波门"
-    ],
-    "thumbnail": "/photos/thumbnails/江滩&凌波门/3E7A1280.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/4",
-      "shutterSpeed": "1/5000",
-      "iso": 400,
-      "date": "2026-04-26"
-    }
-  },
-  {
     "id": "江滩-凌波门-3E7A1298",
     "src": "/photos/江滩&凌波门/3E7A1298.JPG",
     "alt": "3E7A1298",
@@ -156,291 +1049,6 @@ export const photos: PhotoConfig[] = [
     }
   },
   {
-    "id": "江滩-凌波门-3E7A1302",
-    "src": "/photos/江滩&凌波门/3E7A1302.JPG",
-    "alt": "3E7A1302",
-    "tags": [
-      "江滩&凌波门"
-    ],
-    "thumbnail": "/photos/thumbnails/江滩&凌波门/3E7A1302.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/4",
-      "shutterSpeed": "1/4000",
-      "iso": 100,
-      "date": "2026-04-26"
-    }
-  },
-  {
-    "id": "江滩-凌波门-3E7A1303",
-    "src": "/photos/江滩&凌波门/3E7A1303.JPG",
-    "alt": "3E7A1303",
-    "tags": [
-      "江滩&凌波门"
-    ],
-    "thumbnail": "/photos/thumbnails/江滩&凌波门/3E7A1303.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/4",
-      "shutterSpeed": "1/160",
-      "iso": 100,
-      "date": "2026-04-26"
-    }
-  },
-  {
-    "id": "江滩-凌波门-3E7A1304",
-    "src": "/photos/江滩&凌波门/3E7A1304.JPG",
-    "alt": "3E7A1304",
-    "tags": [
-      "江滩&凌波门"
-    ],
-    "thumbnail": "/photos/thumbnails/江滩&凌波门/3E7A1304.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/4",
-      "shutterSpeed": "1/125",
-      "iso": 100,
-      "date": "2026-04-26"
-    }
-  },
-  {
-    "id": "江滩-凌波门-3E7A1308",
-    "src": "/photos/江滩&凌波门/3E7A1308.JPG",
-    "alt": "3E7A1308",
-    "tags": [
-      "江滩&凌波门"
-    ],
-    "thumbnail": "/photos/thumbnails/江滩&凌波门/3E7A1308.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "28mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/250",
-      "iso": 100,
-      "date": "2026-04-26"
-    }
-  },
-  {
-    "id": "江滩-凌波门-3E7A1314",
-    "src": "/photos/江滩&凌波门/3E7A1314.JPG",
-    "alt": "3E7A1314",
-    "tags": [
-      "江滩&凌波门"
-    ],
-    "thumbnail": "/photos/thumbnails/江滩&凌波门/3E7A1314.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/250",
-      "iso": 100,
-      "date": "2026-04-26"
-    }
-  },
-  {
-    "id": "江滩-凌波门-3E7A1315",
-    "src": "/photos/江滩&凌波门/3E7A1315.JPG",
-    "alt": "3E7A1315",
-    "tags": [
-      "江滩&凌波门"
-    ],
-    "thumbnail": "/photos/thumbnails/江滩&凌波门/3E7A1315.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "20mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/250",
-      "iso": 100,
-      "date": "2026-04-26"
-    }
-  },
-  {
-    "id": "江滩-凌波门-3E7A1342",
-    "src": "/photos/江滩&凌波门/3E7A1342.JPG",
-    "alt": "3E7A1342",
-    "tags": [
-      "江滩&凌波门"
-    ],
-    "thumbnail": "/photos/thumbnails/江滩&凌波门/3E7A1342.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "31mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/250",
-      "iso": 100,
-      "date": "2026-04-26"
-    }
-  },
-  {
-    "id": "江滩-凌波门-3E7A1134",
-    "src": "/photos/江滩&凌波门/3E7A1134.JPG",
-    "alt": "3E7A1134",
-    "tags": [
-      "江滩&凌波门"
-    ],
-    "thumbnail": "/photos/thumbnails/江滩&凌波门/3E7A1134.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "32mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/1600",
-      "iso": 100,
-      "date": "2026-04-25"
-    }
-  },
-  {
-    "id": "江滩-凌波门-3E7A1145",
-    "src": "/photos/江滩&凌波门/3E7A1145.JPG",
-    "alt": "3E7A1145",
-    "tags": [
-      "江滩&凌波门"
-    ],
-    "thumbnail": "/photos/thumbnails/江滩&凌波门/3E7A1145.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "35mm",
-      "aperture": "f/3.2",
-      "shutterSpeed": "1/1000",
-      "iso": 100,
-      "date": "2026-04-25"
-    }
-  },
-  {
-    "id": "江滩-凌波门-3E7A1186",
-    "src": "/photos/江滩&凌波门/3E7A1186.JPG",
-    "alt": "3E7A1186",
-    "tags": [
-      "江滩&凌波门"
-    ],
-    "thumbnail": "/photos/thumbnails/江滩&凌波门/3E7A1186.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "35mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/500",
-      "iso": 100,
-      "date": "2026-04-25"
-    }
-  },
-  {
-    "id": "江滩-凌波门-3E7A1206",
-    "src": "/photos/江滩&凌波门/3E7A1206.JPG",
-    "alt": "3E7A1206",
-    "tags": [
-      "江滩&凌波门"
-    ],
-    "thumbnail": "/photos/thumbnails/江滩&凌波门/3E7A1206.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/1.8",
-      "shutterSpeed": "1/8",
-      "iso": 3200,
-      "date": "2026-04-25"
-    }
-  },
-  {
-    "id": "江滩-凌波门-3E7A1210",
-    "src": "/photos/江滩&凌波门/3E7A1210.JPG",
-    "alt": "3E7A1210",
-    "tags": [
-      "江滩&凌波门"
-    ],
-    "thumbnail": "/photos/thumbnails/江滩&凌波门/3E7A1210.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/1.8",
-      "shutterSpeed": "1/25",
-      "iso": 3200,
-      "date": "2026-04-25"
-    }
-  },
-  {
-    "id": "江滩-凌波门-3E7A1215",
-    "src": "/photos/江滩&凌波门/3E7A1215.JPG",
-    "alt": "3E7A1215",
-    "tags": [
-      "江滩&凌波门"
-    ],
-    "thumbnail": "/photos/thumbnails/江滩&凌波门/3E7A1215.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/13",
-      "iso": 3200,
-      "date": "2026-04-25"
-    }
-  },
-  {
-    "id": "江滩-凌波门-3E7A1217",
-    "src": "/photos/江滩&凌波门/3E7A1217.JPG",
-    "alt": "3E7A1217",
-    "tags": [
-      "江滩&凌波门"
-    ],
-    "thumbnail": "/photos/thumbnails/江滩&凌波门/3E7A1217.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/15",
-      "iso": 3200,
-      "date": "2026-04-25"
-    }
-  },
-  {
-    "id": "宠物-3E7A0947",
-    "src": "/photos/宠物/3E7A0947.JPG",
-    "alt": "3E7A0947",
-    "tags": [
-      "宠物"
-    ],
-    "thumbnail": "/photos/thumbnails/宠物/3E7A0947.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/100",
-      "iso": 800,
-      "date": "2026-04-12"
-    }
-  },
-  {
     "id": "宠物-3E7A0950",
     "src": "/photos/宠物/3E7A0950.JPG",
     "alt": "3E7A0950",
@@ -455,25 +1063,6 @@ export const photos: PhotoConfig[] = [
       "focalLength": "40mm",
       "aperture": "f/2",
       "shutterSpeed": "1/100",
-      "iso": 800,
-      "date": "2026-04-12"
-    }
-  },
-  {
-    "id": "宠物-3E7A0958",
-    "src": "/photos/宠物/3E7A0958.JPG",
-    "alt": "3E7A0958",
-    "tags": [
-      "宠物"
-    ],
-    "thumbnail": "/photos/thumbnails/宠物/3E7A0958.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/60",
       "iso": 800,
       "date": "2026-04-12"
     }
@@ -510,25 +1099,6 @@ export const photos: PhotoConfig[] = [
       "model": "Canon EOS R7",
       "lens": "17-40mm F1.8 DC | Art 025",
       "focalLength": "32mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/60",
-      "iso": 800,
-      "date": "2026-04-12"
-    }
-  },
-  {
-    "id": "宠物-3E7A0965",
-    "src": "/photos/宠物/3E7A0965.JPG",
-    "alt": "3E7A0965",
-    "tags": [
-      "宠物"
-    ],
-    "thumbnail": "/photos/thumbnails/宠物/3E7A0965.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "28mm",
       "aperture": "f/2",
       "shutterSpeed": "1/60",
       "iso": 800,
@@ -593,196 +1163,6 @@ export const photos: PhotoConfig[] = [
     }
   },
   {
-    "id": "黎黄陂路-3E7A0975",
-    "src": "/photos/黎黄陂路/3E7A0975.JPG",
-    "alt": "3E7A0975",
-    "tags": [
-      "黎黄陂路"
-    ],
-    "thumbnail": "/photos/thumbnails/黎黄陂路/3E7A0975.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "35mm",
-      "aperture": "f/1.8",
-      "shutterSpeed": "1/400",
-      "iso": 100,
-      "date": "2026-04-12"
-    }
-  },
-  {
-    "id": "黎黄陂路-3E7A0976",
-    "src": "/photos/黎黄陂路/3E7A0976.JPG",
-    "alt": "3E7A0976",
-    "tags": [
-      "黎黄陂路"
-    ],
-    "thumbnail": "/photos/thumbnails/黎黄陂路/3E7A0976.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "38mm",
-      "aperture": "f/1.8",
-      "shutterSpeed": "1/400",
-      "iso": 100,
-      "date": "2026-04-12"
-    }
-  },
-  {
-    "id": "黎黄陂路-3E7A0995",
-    "src": "/photos/黎黄陂路/3E7A0995.JPG",
-    "alt": "3E7A0995",
-    "tags": [
-      "黎黄陂路"
-    ],
-    "thumbnail": "/photos/thumbnails/黎黄陂路/3E7A0995.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/60",
-      "iso": 100,
-      "date": "2026-04-12"
-    }
-  },
-  {
-    "id": "黎黄陂路-3E7A1006",
-    "src": "/photos/黎黄陂路/3E7A1006.JPG",
-    "alt": "3E7A1006",
-    "tags": [
-      "黎黄陂路"
-    ],
-    "thumbnail": "/photos/thumbnails/黎黄陂路/3E7A1006.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/125",
-      "iso": 320,
-      "date": "2026-04-12"
-    }
-  },
-  {
-    "id": "黎黄陂路-3E7A1014",
-    "src": "/photos/黎黄陂路/3E7A1014.JPG",
-    "alt": "3E7A1014",
-    "tags": [
-      "黎黄陂路"
-    ],
-    "thumbnail": "/photos/thumbnails/黎黄陂路/3E7A1014.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "23mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/125",
-      "iso": 100,
-      "date": "2026-04-12"
-    }
-  },
-  {
-    "id": "黎黄陂路-3E7A1022",
-    "src": "/photos/黎黄陂路/3E7A1022.JPG",
-    "alt": "3E7A1022",
-    "tags": [
-      "黎黄陂路"
-    ],
-    "thumbnail": "/photos/thumbnails/黎黄陂路/3E7A1022.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/160",
-      "iso": 100,
-      "date": "2026-04-12"
-    }
-  },
-  {
-    "id": "黎黄陂路-3E7A1025",
-    "src": "/photos/黎黄陂路/3E7A1025.JPG",
-    "alt": "3E7A1025",
-    "tags": [
-      "黎黄陂路"
-    ],
-    "thumbnail": "/photos/thumbnails/黎黄陂路/3E7A1025.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/640",
-      "iso": 100,
-      "date": "2026-04-12"
-    }
-  },
-  {
-    "id": "黎黄陂路-3E7A1026",
-    "src": "/photos/黎黄陂路/3E7A1026.JPG",
-    "alt": "3E7A1026",
-    "tags": [
-      "黎黄陂路"
-    ],
-    "thumbnail": "/photos/thumbnails/黎黄陂路/3E7A1026.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/250",
-      "iso": 100,
-      "date": "2026-04-12"
-    }
-  },
-  {
-    "id": "黎黄陂路-3E7A1030",
-    "src": "/photos/黎黄陂路/3E7A1030.JPG",
-    "alt": "3E7A1030",
-    "tags": [
-      "黎黄陂路"
-    ],
-    "thumbnail": "/photos/thumbnails/黎黄陂路/3E7A1030.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "28mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/125",
-      "iso": 100,
-      "date": "2026-04-12"
-    }
-  },
-  {
-    "id": "黎黄陂路-3E7A1040",
-    "src": "/photos/黎黄陂路/3E7A1040.JPG",
-    "alt": "3E7A1040",
-    "tags": [
-      "黎黄陂路"
-    ],
-    "thumbnail": "/photos/thumbnails/黎黄陂路/3E7A1040.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/100",
-      "iso": 100,
-      "date": "2026-04-12"
-    }
-  },
-  {
     "id": "园博园-3E7A0167",
     "src": "/photos/园博园/3E7A0167.JPG",
     "alt": "3E7A0167",
@@ -816,25 +1196,6 @@ export const photos: PhotoConfig[] = [
       "focalLength": "38mm",
       "aperture": "f/2.8",
       "shutterSpeed": "1/400",
-      "iso": 100,
-      "date": "2026-04-06"
-    }
-  },
-  {
-    "id": "园博园-3E7A0195",
-    "src": "/photos/园博园/3E7A0195.JPG",
-    "alt": "3E7A0195",
-    "tags": [
-      "园博园"
-    ],
-    "thumbnail": "/photos/thumbnails/园博园/3E7A0195.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/4",
-      "shutterSpeed": "1/125",
       "iso": 100,
       "date": "2026-04-06"
     }
@@ -874,25 +1235,6 @@ export const photos: PhotoConfig[] = [
       "aperture": "f/2",
       "shutterSpeed": "1/400",
       "iso": 200,
-      "date": "2026-04-06"
-    }
-  },
-  {
-    "id": "园博园-3E7A0796",
-    "src": "/photos/园博园/3E7A0796.JPG",
-    "alt": "3E7A0796",
-    "tags": [
-      "园博园"
-    ],
-    "thumbnail": "/photos/thumbnails/园博园/3E7A0796.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "37mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/125",
-      "iso": 100,
       "date": "2026-04-06"
     }
   },
@@ -989,367 +1331,6 @@ export const photos: PhotoConfig[] = [
       "shutterSpeed": "1/3",
       "iso": 160,
       "date": "2026-04-05"
-    }
-  },
-  {
-    "id": "植物园-3E7A0017",
-    "src": "/photos/植物园/3E7A0017.JPG",
-    "alt": "3E7A0017",
-    "tags": [
-      "植物园"
-    ],
-    "thumbnail": "/photos/thumbnails/植物园/3E7A0017.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/1.8",
-      "shutterSpeed": "1/1000",
-      "iso": 100,
-      "date": "2026-04-04"
-    }
-  },
-  {
-    "id": "植物园-3E7A0022",
-    "src": "/photos/植物园/3E7A0022.JPG",
-    "alt": "3E7A0022",
-    "tags": [
-      "植物园"
-    ],
-    "thumbnail": "/photos/thumbnails/植物园/3E7A0022.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/1.8",
-      "shutterSpeed": "1/1250",
-      "iso": 100,
-      "date": "2026-04-04"
-    }
-  },
-  {
-    "id": "植物园-3E7A0029",
-    "src": "/photos/植物园/3E7A0029.JPG",
-    "alt": "3E7A0029",
-    "tags": [
-      "植物园"
-    ],
-    "thumbnail": "/photos/thumbnails/植物园/3E7A0029.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/2000",
-      "iso": 100,
-      "date": "2026-04-04"
-    }
-  },
-  {
-    "id": "植物园-3E7A0031",
-    "src": "/photos/植物园/3E7A0031.JPG",
-    "alt": "3E7A0031",
-    "tags": [
-      "植物园"
-    ],
-    "thumbnail": "/photos/thumbnails/植物园/3E7A0031.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/2000",
-      "iso": 100,
-      "date": "2026-04-04"
-    }
-  },
-  {
-    "id": "植物园-3E7A0055",
-    "src": "/photos/植物园/3E7A0055.JPG",
-    "alt": "3E7A0055",
-    "tags": [
-      "植物园"
-    ],
-    "thumbnail": "/photos/thumbnails/植物园/3E7A0055.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/320",
-      "iso": 100,
-      "date": "2026-04-04"
-    }
-  },
-  {
-    "id": "植物园-3E7A0064",
-    "src": "/photos/植物园/3E7A0064.JPG",
-    "alt": "3E7A0064",
-    "tags": [
-      "植物园"
-    ],
-    "thumbnail": "/photos/thumbnails/植物园/3E7A0064.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "39mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/800",
-      "iso": 400,
-      "date": "2026-04-04"
-    }
-  },
-  {
-    "id": "植物园-3E7A0070",
-    "src": "/photos/植物园/3E7A0070.JPG",
-    "alt": "3E7A0070",
-    "tags": [
-      "植物园"
-    ],
-    "thumbnail": "/photos/thumbnails/植物园/3E7A0070.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/1000",
-      "iso": 400,
-      "date": "2026-04-04"
-    }
-  },
-  {
-    "id": "植物园-3E7A0074",
-    "src": "/photos/植物园/3E7A0074.JPG",
-    "alt": "3E7A0074",
-    "tags": [
-      "植物园"
-    ],
-    "thumbnail": "/photos/thumbnails/植物园/3E7A0074.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/400",
-      "iso": 400,
-      "date": "2026-04-04"
-    }
-  },
-  {
-    "id": "植物园-3E7A0075",
-    "src": "/photos/植物园/3E7A0075.JPG",
-    "alt": "3E7A0075",
-    "tags": [
-      "植物园"
-    ],
-    "thumbnail": "/photos/thumbnails/植物园/3E7A0075.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/500",
-      "iso": 400,
-      "date": "2026-04-04"
-    }
-  },
-  {
-    "id": "植物园-3E7A0083",
-    "src": "/photos/植物园/3E7A0083.JPG",
-    "alt": "3E7A0083",
-    "tags": [
-      "植物园"
-    ],
-    "thumbnail": "/photos/thumbnails/植物园/3E7A0083.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "29mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/80",
-      "iso": 125,
-      "date": "2026-04-04"
-    }
-  },
-  {
-    "id": "植物园-3E7A0087",
-    "src": "/photos/植物园/3E7A0087.JPG",
-    "alt": "3E7A0087",
-    "tags": [
-      "植物园"
-    ],
-    "thumbnail": "/photos/thumbnails/植物园/3E7A0087.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/80",
-      "iso": 500,
-      "date": "2026-04-04"
-    }
-  },
-  {
-    "id": "植物园-3E7A0090",
-    "src": "/photos/植物园/3E7A0090.JPG",
-    "alt": "3E7A0090",
-    "tags": [
-      "植物园"
-    ],
-    "thumbnail": "/photos/thumbnails/植物园/3E7A0090.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/80",
-      "iso": 160,
-      "date": "2026-04-04"
-    }
-  },
-  {
-    "id": "植物园-3E7A0097",
-    "src": "/photos/植物园/3E7A0097.JPG",
-    "alt": "3E7A0097",
-    "tags": [
-      "植物园"
-    ],
-    "thumbnail": "/photos/thumbnails/植物园/3E7A0097.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "26mm",
-      "aperture": "f/8",
-      "shutterSpeed": "1/10",
-      "iso": 100,
-      "date": "2026-04-04"
-    }
-  },
-  {
-    "id": "植物园-3E7A0109",
-    "src": "/photos/植物园/3E7A0109.JPG",
-    "alt": "3E7A0109",
-    "tags": [
-      "植物园"
-    ],
-    "thumbnail": "/photos/thumbnails/植物园/3E7A0109.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "37mm",
-      "aperture": "f/2.8",
-      "shutterSpeed": "1/125",
-      "iso": 160,
-      "date": "2026-04-04"
-    }
-  },
-  {
-    "id": "植物园-3E7A0110",
-    "src": "/photos/植物园/3E7A0110.JPG",
-    "alt": "3E7A0110",
-    "tags": [
-      "植物园"
-    ],
-    "thumbnail": "/photos/thumbnails/植物园/3E7A0110.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "17mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/1000",
-      "iso": 800,
-      "date": "2026-04-04"
-    }
-  },
-  {
-    "id": "植物园-3E7A0111",
-    "src": "/photos/植物园/3E7A0111.JPG",
-    "alt": "3E7A0111",
-    "tags": [
-      "植物园"
-    ],
-    "thumbnail": "/photos/thumbnails/植物园/3E7A0111.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/400",
-      "iso": 800,
-      "date": "2026-04-04"
-    }
-  },
-  {
-    "id": "植物园-3E7A0112",
-    "src": "/photos/植物园/3E7A0112.JPG",
-    "alt": "3E7A0112",
-    "tags": [
-      "植物园"
-    ],
-    "thumbnail": "/photos/thumbnails/植物园/3E7A0112.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "40mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/100",
-      "iso": 200,
-      "date": "2026-04-04"
-    }
-  },
-  {
-    "id": "植物园-3E7A0113",
-    "src": "/photos/植物园/3E7A0113.JPG",
-    "alt": "3E7A0113",
-    "tags": [
-      "植物园"
-    ],
-    "thumbnail": "/photos/thumbnails/植物园/3E7A0113.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "31mm",
-      "aperture": "f/2",
-      "shutterSpeed": "1/125",
-      "iso": 200,
-      "date": "2026-04-04"
-    }
-  },
-  {
-    "id": "植物园-3E7A0114",
-    "src": "/photos/植物园/3E7A0114.JPG",
-    "alt": "3E7A0114",
-    "tags": [
-      "植物园"
-    ],
-    "thumbnail": "/photos/thumbnails/植物园/3E7A0114.JPG",
-    "exif": {
-      "make": "Canon",
-      "model": "Canon EOS R7",
-      "lens": "17-40mm F1.8 DC | Art 025",
-      "focalLength": "30mm",
-      "aperture": "f/2.8",
-      "shutterSpeed": "1/125",
-      "iso": 125,
-      "date": "2026-04-04"
     }
   }
 ];
